@@ -1,0 +1,11 @@
+{"i": 3, "start_zyx": [9756, 14433, 11786], "valid_count": 131072, "selected_count": 18772, "low_zyx": [9769, 14433, 11821], "high_zyx": [9788, 14497, 11850]}
+{"i": 5, "start_zyx": [6229, 17611, 27556], "valid_count": 131072, "selected_count": 16598, "low_zyx": [6248, 17611, 27570], "high_zyx": [6261, 17675, 27607]}
+{"i": 13, "start_zyx": [17411, 2584, 19267], "valid_count": 131072, "selected_count": 54, "low_zyx": [17431, 2628, 19329], "high_zyx": [17443, 2641, 19331]}
+{"i": 14, "start_zyx": [23032, 17947, 9851], "valid_count": 131072, "selected_count": 17108, "low_zyx": [23032, 17947, 9851], "high_zyx": [23064, 17986, 9893]}
+{"i": 15, "start_zyx": [13577, 12992, 25931], "valid_count": 131072, "selected_count": 33351, "low_zyx": [13583, 13019, 25931], "high_zyx": [13609, 13056, 25995]}
+{"i": 17, "start_zyx": [16520, 31107, 16999], "valid_count": 131072, "selected_count": 141, "low_zyx": [16551, 31107, 16999], "high_zyx": [16552, 31119, 17027]}
+{"i": 24, "start_zyx": [26070, 18905, 17968], "valid_count": 131072, "selected_count": 24, "low_zyx": [26098, 18958, 18030], "high_zyx": [26102, 18962, 18032]}
+{"i": 34, "start_zyx": [36377, 30775, 8843], "valid_count": 131072, "selected_count": 584, "low_zyx": [36377, 30775, 8901], "high_zyx": [36396, 30788, 8907]}
+{"i": 38, "start_zyx": [39388, 19368, 9248], "valid_count": 131072, "selected_count": 10968, "low_zyx": [39388, 19368, 9269], "high_zyx": [39420, 19391, 9312]}
+{"i": 39, "start_zyx": [44818, 23496, 12192], "valid_count": 131072, "selected_count": 7466, "low_zyx": [44818, 23496, 12238], "high_zyx": [44850, 23517, 12256]}
+{"i": 47, "start_zyx": [50018, 7762, 14853], "valid_count": 131072, "selected_count": 24020, "low_zyx": [50018, 7772, 14853], "high_zyx": [50050, 7826, 14890]}
